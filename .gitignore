@@ -1,0 +1,7 @@
+build/
+sim/verilogsim.log
+sim/verilogsim.trace
+sim/verilogsim.plog
+sim/verilogsim.ptrace
+*.vcd
+*.trace
